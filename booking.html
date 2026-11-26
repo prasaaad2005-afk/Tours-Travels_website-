@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book your next trip with Tours and Travels.">
+  <title>Booking - Tours & Travels</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body class="d-flex min-vh-100 flex-column">
+  <nav class="navbar navbar-expand-lg site-navbar" aria-label="Primary navigation">
+    <div class="container-fluid px-3 px-lg-5">
+      <a class="navbar-brand" href="index1.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M15.964 6.78a.5.5 0 0 0-.158-.278L8.743 1.146a.5.5 0 0 0-.588 0L.194 6.502a.5.5 0 0 0 .103.878l5.113 1.71 3.376 6.746a.5.5 0 0 0 .928-.02l3.374-6.744 5.113-1.71a.5.5 0 0 0 .103-.878z"/></svg>
+        Tours & Travels
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavbar" aria-controls="siteNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="siteNavbar">
+        <ul class="navbar-nav me-auto mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index1.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-auth-buttons ms-lg-3">
+          <a href="signup.html" class="btn btn-warning">Sign Up</a>
+          <a href="login.html" class="btn btn-outline-light">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="site-main flex-grow-1">
+    <section class="page-hero">
+      <div class="container text-center">
+        <h1>Book Your Trip</h1>
+        <p class="lead">Share your travel details and we will help you plan the next step.</p>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xl-10">
+            <div class="form-card overflow-hidden">
+              <div class="row g-0">
+                <div class="col-lg-4 d-none d-lg-flex flex-column justify-content-center p-5 text-white booking-side">
+                  <h2 class="fw-bold">Ready for your next journey?</h2>
+                  <p class="mb-4">Choose a destination, pick your travel date, and submit the request. Our team will contact you to confirm the details.</p>
+                  <ul class="list-unstyled">
+                    <li class="mb-3 d-flex gap-2"><span aria-hidden="true">✓</span> Simple booking form</li>
+                    <li class="mb-3 d-flex gap-2"><span aria-hidden="true">✓</span> Multiple destinations</li>
+                    <li class="d-flex gap-2"><span aria-hidden="true">✓</span> Travel support included</li>
+                  </ul>
+                </div>
+                <div class="col-lg-8 p-4 p-md-5">
+                  <div class="mb-4">
+                    <span class="eyebrow">Booking details</span>
+                    <h2 class="h4 fw-bold mb-1 text-brand-dark">Tell us about your trip</h2>
+                    <p class="text-muted mb-0">Fields marked with * are required.</p>
+                  </div>
+                  <form data-form-success="Booking request received. Our travel team will contact you soon.">
+                    <div class="alert alert-success d-none form-status" role="alert"></div>
+                    <div class="row g-4">
+                      <div class="col-md-6">
+                        <label for="fullName" class="form-label">Full Name *</label>
+                        <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Enter your name" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="email" class="form-label">Email Address *</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="phone" class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" name="phone" placeholder="Enter your phone number">
+                      </div>
+                      <div class="col-md-6">
+                        <label for="destination" class="form-label">Destination *</label>
+                        <select class="form-select" id="destination" name="destination" required>
+                          <option value="" selected disabled>Select destination</option>
+                          <option value="Kerala">Kerala</option>
+                          <option value="Agra">Agra</option>
+                          <option value="Kashmir">Kashmir</option>
+                          <option value="Goa">Goa</option>
+                          <option value="Kedarnath">Kedarnath</option>
+                          <option value="Tirupati">Tirupati</option>
+                        </select>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="travelDate" class="form-label">Travel Date *</label>
+                        <input type="date" class="form-control" id="travelDate" name="travelDate" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="numberOfPeople" class="form-label">Number of People *</label>
+                        <input type="number" class="form-control" id="numberOfPeople" name="numberOfPeople" min="1" value="1" required>
+                      </div>
+                      <div class="col-12">
+                        <label for="specialRequests" class="form-label">Special Requests</label>
+                        <textarea class="form-control" id="specialRequests" name="specialRequests" rows="4" placeholder="Add travel preferences, hotel needs, or other important details"></textarea>
+                      </div>
+                      <div class="col-12">
+                        <button type="submit" class="btn btn-success form-submit-btn w-100">Submit Booking Request</button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-3">Tours & Travels</div>
+          <p class="mb-4">Thoughtfully planned journeys for travelers who want beautiful places, comfortable stays, and dependable support.</p>
+          <p class="mb-0"><strong>Travel email:</strong> hello@tourstravels.example</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Explore</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index1.html">Home</a></li>
+            <li class="mb-2"><a href="about.html">About</a></li>
+            <li class="mb-2"><a href="packages.html">Packages</a></li>
+            <li class="mb-2"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6>Popular trips</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="destination.html">Kerala</a></li>
+            <li class="mb-2"><a href="destination.html">Agra</a></li>
+            <li class="mb-2"><a href="destination.html">Kashmir</a></li>
+            <li class="mb-2"><a href="destination.html">Goa</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6>Start planning</h6>
+          <p class="mb-3">Tell us your destination and preferred dates to receive a custom travel plan.</p>
+          <a href="booking.html" class="btn btn-warning btn-sm">Book a Trip</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom py-3">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <span>© 2026 Tours & Travels. All rights reserved.</span>
+        <span>Designed with Bootstrap</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tours and Travels helps you discover destinations, compare travel packages, and book your next adventure.">
+  <title>Home - Tours & Travels</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body class="d-flex min-vh-100 flex-column">
+  <nav class="navbar navbar-expand-lg site-navbar" aria-label="Primary navigation">
+    <div class="container-fluid px-3 px-lg-5">
+      <a class="navbar-brand" href="index1.html">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M15.964 6.78a.5.5 0 0 0-.158-.278L8.743 1.146a.5.5 0 0 0-.588 0L.194 6.502a.5.5 0 0 0 .103.878l5.113 1.71 3.376 6.746a.5.5 0 0 0 .928-.02l3.374-6.744 5.113-1.71a.5.5 0 0 0 .103-.878z"/></svg>
+        Tours & Travels
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavbar" aria-controls="siteNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="siteNavbar">
+        <ul class="navbar-nav me-auto mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index1.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-auth-buttons ms-lg-3">
+          <a href="signup.html" class="btn btn-warning">Sign Up</a>
+          <a href="login.html" class="btn btn-outline-light">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="site-main flex-grow-1">
+    <section class="hero-carousel carousel slide" id="travelHero" data-bs-ride="carousel" aria-label="Featured travel destinations">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#travelHero" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#travelHero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#travelHero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/bg1.jpg" class="d-block w-100" alt="Mountain valley travel destination">
+          <div class="carousel-caption">
+            <h1>Explore New Mountains</h1>
+            <p>Plan your next trip with handpicked routes, trusted stays, and memorable experiences.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+              <a href="packages.html" class="btn btn-warning">View Packages</a>
+              <a href="destination.html" class="btn btn-outline-light">Explore Destinations</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/bg2.jpg" class="d-block w-100" alt="Beautiful scenic travel view">
+          <div class="carousel-caption">
+            <h2>Discover Beautiful Views</h2>
+            <p>Enjoy exclusive travel packages created for every budget and travel style.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+              <a href="booking.html" class="btn btn-warning">Book Your Trip</a>
+              <a href="about.html" class="btn btn-outline-light">Why Choose Us</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/bg3.jpg" class="d-block w-100" alt="Hot air balloon over scenic landscape">
+          <div class="carousel-caption">
+            <h2>Travel Beyond Ordinary</h2>
+            <p>From mountains to beaches, find the journey that matches your next adventure.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+              <a href="packages.html" class="btn btn-warning">See Packages</a>
+              <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#travelHero" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous slide</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#travelHero" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next slide</span>
+      </button>
+    </section>
+
+    <section class="section-shell bg-white">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Why choose us</span>
+          <h2>Travel made simple, safe, and enjoyable</h2>
+          <p>We focus on clear booking, comfortable stays, and support throughout your journey.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature-item">
+              <span class="icon-badge" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg>
+              </span>
+              <h3>Easy Booking</h3>
+              <p>Reserve your trip in a few simple steps with a clear and straightforward process.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-item">
+              <span class="icon-badge warning" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 20V7l8-4 8 4v13"/><path d="M9 20v-6h6v6M8 10h.01M16 10h.01"/></svg>
+              </span>
+              <h3>Best Hotels</h3>
+              <p>Stay in carefully selected hotels that balance comfort, location, and value.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-item">
+              <span class="icon-badge dark" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="2"/><rect x="17" y="13" width="4" height="6" rx="2"/><path d="M19 19a4 4 0 0 1-4 3h-2"/></svg>
+              </span>
+              <h3>24/7 Support</h3>
+              <p>Get help before, during, and after your trip whenever you need assistance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Destinations</span>
+          <h2>Popular destinations</h2>
+          <p>Start with a place that feels right, then build the trip around your interests.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="position-relative overflow-hidden">
+                <img src="images/kerela1.avif" class="card-img-top" alt="Green Kerala backwaters and nature">
+                <span class="position-absolute top-0 end-0 m-3 badge text-bg-warning">Nature</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Kerala</h3>
+                <p class="card-text">Experience quiet backwaters, green hills, and peaceful coastal landscapes.</p>
+                <a href="destination.html" class="btn btn-primary">Explore Destination</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="position-relative overflow-hidden">
+                <img src="images/jaipur2.avif" class="card-img-top" alt="Taj Mahal in Agra">
+                <span class="position-absolute top-0 end-0 m-3 badge text-bg-primary">Heritage</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Agra</h3>
+                <p class="card-text">Visit iconic monuments and discover the history of one of India's grand cities.</p>
+                <a href="destination.html" class="btn btn-primary">Explore Destination</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="position-relative overflow-hidden">
+                <img src="images/kashmir3.avif" class="card-img-top" alt="Scenic Kashmir valley landscape">
+                <span class="position-absolute top-0 end-0 m-3 badge text-bg-success">Mountains</span>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Kashmir</h3>
+                <p class="card-text">Find hidden beauty among mountains, lakes, and unforgettable valley views.</p>
+                <a href="destination.html" class="btn btn-primary">Explore Destination</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell bg-white">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Travel packages</span>
+          <h2>Featured travel packages</h2>
+          <p>Compare destinations, durations, and prices before choosing your next journey.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="card-body">
+                <span class="badge text-bg-light border mb-3">4 Days / 3 Nights</span>
+                <h3 class="card-title">Kerala & Munnar Package</h3>
+                <p class="card-text">A relaxed nature escape covering Kerala's highlights and Munnar's hills.</p>
+                <div class="price-row">
+                  <div class="price">₹12,500<small> / person</small></div>
+                  <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="card-body">
+                <span class="badge text-bg-light border mb-3">2 Days / 1 Night</span>
+                <h3 class="card-title">Agra Tours</h3>
+                <p class="card-text">A focused heritage trip built around Agra's most famous landmarks.</p>
+                <div class="price-row">
+                  <div class="price">₹10,500<small> / person</small></div>
+                  <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="card-body">
+                <span class="badge text-bg-light border mb-3">5 Days / 4 Nights</span>
+                <h3 class="card-title">Kashmir Package</h3>
+                <p class="card-text">A scenic mountain escape with time for lakes, valleys, and local culture.</p>
+                <div class="price-row">
+                  <div class="price">₹15,000<small> / person</small></div>
+                  <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="card-body">
+                <span class="badge text-bg-light border mb-3">3 Days / 2 Nights</span>
+                <h3 class="card-title">Goa Fun & Party</h3>
+                <p class="card-text">A lively beach getaway with stays, transfers, and flexible travel options.</p>
+                <div class="price-row">
+                  <div class="price">₹18,500<small> / person</small></div>
+                  <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="card-body">
+                <span class="badge text-bg-light border mb-3">6 Days / 5 Nights</span>
+                <h3 class="card-title">Kedarnath Trek</h3>
+                <p class="card-text">A spiritual mountain journey for travelers who enjoy pilgrimage and trekking.</p>
+                <div class="price-row">
+                  <div class="price">₹20,000<small> / person</small></div>
+                  <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card travel-card">
+              <div class="card-body">
+                <span class="badge text-bg-light border mb-3">2 Days / 1 Night</span>
+                <h3 class="card-title">Tirupati Balaji</h3>
+                <p class="card-text">A convenient pilgrimage package focused on Tirumala and nearby attractions.</p>
+                <div class="price-row">
+                  <div class="price">₹16,800<small> / person</small></div>
+                  <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell bg-white">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Ready to travel?</span>
+          <h2>Tell us where you want to go</h2>
+          <p>Share a few details and our team can help shape the right travel plan for you.</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="form-card overflow-hidden">
+              <div class="p-4 p-md-5">
+                <form data-form-success="Booking request received. Our travel team will contact you soon.">
+                  <div class="alert alert-success d-none form-status" role="alert"></div>
+                  <div class="row g-4">
+                    <div class="col-md-6">
+                      <label for="fullName" class="form-label">Full Name</label>
+                      <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="email" class="form-label">Email Address</label>
+                      <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="destination" class="form-label">Destination</label>
+                      <select class="form-select" id="destination" name="destination" required>
+                        <option value="" selected disabled>Select destination</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Agra">Agra</option>
+                        <option value="Kashmir">Kashmir</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Kedarnath">Kedarnath</option>
+                        <option value="Tirupati">Tirupati</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="travelDate" class="form-label">Travel Date</label>
+                      <input type="date" class="form-control" id="travelDate" name="travelDate" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="numberOfPeople" class="form-label">Number of People</label>
+                      <input type="number" class="form-control" id="numberOfPeople" name="numberOfPeople" min="1" value="1" required>
+                    </div>
+                    <div class="col-md-6 d-flex align-items-end">
+                      <button type="submit" class="btn btn-success form-submit-btn w-100">Submit Booking Request</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-3">Tours & Travels</div>
+          <p class="mb-4">Thoughtfully planned journeys for travelers who want beautiful places, comfortable stays, and dependable support.</p>
+          <p class="mb-0"><strong>Travel email:</strong> hello@tourstravels.example</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Explore</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index1.html">Home</a></li>
+            <li class="mb-2"><a href="about.html">About</a></li>
+            <li class="mb-2"><a href="packages.html">Packages</a></li>
+            <li class="mb-2"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6>Popular trips</h6>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="destination.html">Kerala</a></li>
+            <li class="mb-2"><a href="destination.html">Agra</a></li>
+            <li class="mb-2"><a href="destination.html">Kashmir</a></li>
+            <li class="mb-2"><a href="destination.html">Goa</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6>Start planning</h6>
+          <p class="mb-3">Tell us your destination and preferred dates to receive a custom travel plan.</p>
+          <a href="booking.html" class="btn btn-warning btn-sm">Book a Trip</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom py-3">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <span>© 2026 Tours & Travels. All rights reserved.</span>
+        <span>Designed with Bootstrap</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
